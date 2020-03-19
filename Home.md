@@ -1,1 +1,1 @@
-This wiki is used for the extension help pages. See the links to the right.
+--->
