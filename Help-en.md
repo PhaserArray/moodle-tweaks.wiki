@@ -1,1 +1,0 @@
-This is the english help wiki page.
