@@ -1,12 +1,13 @@
 * **How do I enable the extension?**  
-Navigate to the moodle environment of your choice and click the ![extension button](https://i.imgur.com/M2wNrlz.png "extension button"). The button in the popup should display the hostname of the site you're on, click it to run the extension on that site. If you're turning it on for the first time, it will require permission to access the site. That's it, you should be done!  
+Mine enda 
+Navigate to the Moodle environment of your choice and click the ![extension button](https://i.imgur.com/M2wNrlz.png "extension button"). The button in the popup should display the hostname of the site you're on, click it to run the extension on that site. If you're turning it on for the first time, it will require permission to access the site. That's it, you should be done!  
 &nbsp;  
-As a footnote: Give it a couple of seconds before reopening the prompt, it may take a few moments to check the site. If it then says `not moodle`, check to see you're focused on a valid moodle environment. 
+As a footnote: Give it a couple of seconds before reopening the prompt, it may take a few moments to check the site. If it then says `not moodle`, check to see you're focused on a valid Moodle environment. 
 
 * **How do I disable the extension?**  
 If you wish to disable the extension on a specific domain, the process is the same as enabling it: Navigate to the domain, click the extension button and click on the blue button at the top to stop running it.
 
-* **Does this work with my moodle environment?**  
+* **Does this work with my Moodle environment?**  
 This extension only runs on Moodle 3.x, which is checked by looking for the version string in the first 250 characters of  `/lib/upgrade.txt`.
 
 * **What do the button colors mean?**  
@@ -29,8 +30,8 @@ Moodle has a feature called books, said books can have many pages. This module c
     * **Single Page Dictionaries**  
 Moodle's dictionaries are usually split into multiple pages with just a few items on each page, this automatically loads all items on one page.
     * **Middle-Click Fix**  
-Middle-clicking offsite links sometimes opens another moodle tab with just the offsite link that you have to click again. This adds a flag to automatically redirect you to that page instead of having to click twice.
+Middle-clicking offsite links sometimes opens another Moodle tab with just the offsite link that you have to click again. This adds a flag to automatically redirect you to that page instead of having to click twice.
     * **Popups As Tabs**  
 When editing a course, teachers have an option to have links open in tiny popup windows. These little windows are just awful, modern browsers have tabs for a reason, so this module forces these popups to open as normal links.
     * **Prevent Logging Out**  
-Moodle sessions expire when you're idle for too long, which can cause issues if you're taking a test or something that shouldn't be interrupted. This module performs a GET request on the moodle environment's homepage every 10 minutes, thus hopefully preventing logout due to inactivity.
+Moodle sessions expire when you're idle for too long, which can cause issues if you're taking a test or something that shouldn't be interrupted. This module performs a GET request on the Moodle environment's homepage every 10 minutes, thus hopefully preventing logout due to inactivity.
