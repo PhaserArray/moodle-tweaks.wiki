@@ -19,18 +19,18 @@ Moodulid on põhimõtteliselt erinevad laienduse funktsioonid. Need on moodulid,
 Mooduleid lülitatakse sisse iga saidi jaoks eraldi. Nende lülitamiseks peab saidil laiendus jooksma, siis muutuvad nähtavaks selle saidi nupu all ka moodulite nupud. Mooduli sisse või välja lülitamiseks vajuta sellele vastavat nuppu.
 
 * **Ma muutsin mooduli olekut, miks see kohe saidil ei muutunud?**  
-Moodulid laadivad koos lehega. Pärast nende oleku muutmist on vaja värskendada juba lahti olevad Moodle keskkonna lehed.
+Moodulid laadivad koos lehega. Pärast nende oleku muutust on vaja värskendada juba lahti olevad Moodle keskkonna lehed.
 
-* **What does each module do?**  
-There are currently 5 modules, but feel free to suggest more [by opening an issue](https://github.com/PhaserArray/moodle-tweaks/issues). They are:  
-    * **Single Page Books**  
+* **Mis moodulid on hetkel olemas ja mida need teevad?**  
+Hetkel on 5 moodulit, kuid [võite siin lingil Inglise keeles rohkem soovitada](https://github.com/PhaserArray/moodle-tweaks/issues). Need moodulid on:  
+    * **Ühelehelised Raamatud**  
 Moodle has a feature called books, said books can have many pages. This module combines those pages into one large page for an easier reading experience.
 ![Example of Single Page Books](https://i.imgur.com/NS2jQyU.png "Example of Single Page Books")
-    * **Single Page Dictionaries**  
+    * **Ühelehelised Sõnastikud**  
 Moodle's dictionaries are usually split into multiple pages with just a few items on each page, this automatically loads all items on one page.
-    * **Middle-Click Fix**  
+    * **Keskklõpsu parandus**  
 Middle-clicking offsite links sometimes opens another Moodle tab with just the offsite link that you have to click again. This adds a flag to automatically redirect you to that page instead of having to click twice.
-    * **Popups As Tabs**  
+    * **Hüpikaknad vahelehtedenas**  
 When editing a course, teachers have an option to have links open in tiny popup windows. These little windows are just awful, modern browsers have tabs for a reason, so this module forces these popups to open as normal links.
-    * **Prevent Logging Out**  
+    * **Väldi välja logimist**  
 Moodle sessions expire when you're idle for too long, which can cause issues if you're taking a test or something that shouldn't be interrupted. This module performs a GET request on the Moodle environment's homepage every 10 minutes, thus hopefully preventing logout due to inactivity.
