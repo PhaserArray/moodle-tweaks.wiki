@@ -6,8 +6,8 @@ As a footnote: Give it a couple of seconds before reopening the prompt, it may t
 * **How do I disable the extension?**  
 If you wish to disable the extension on a specific domain, the process is the same as enabling it: Navigate to the domain, click the extension button and click on the blue button at the top to stop running it.
 
-* **Does this work with my Moodle environment?**  
-This extension only runs on Moodle 3.x, which is checked by looking for the version string in the first 250 characters of  `/lib/upgrade.txt`.
+* **Does this work with my Moodle environment? How many can I run it on?**  
+This extension only runs on Moodle 3.x, which is checked by looking for the version string in the first 250 characters of  `/lib/upgrade.txt`. You can run it on as many Moodle sites as you'd like, keep in mind that settings are stored separately for each site.
 
 * **What do the button colors mean?**  
 All buttons have three possible states: on (blue), off (white), unclickable (grey)
