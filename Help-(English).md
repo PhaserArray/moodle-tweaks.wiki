@@ -23,14 +23,14 @@ Modules are loaded when a matching page loads, you need to reload the page for t
 
 * **What does each module do?**  
 There are currently 5 modules, but feel free to suggest more [by opening an issue](https://github.com/PhaserArray/moodle-tweaks/issues). They are:  
-    * Single Page Books  
+    * **Single Page Books**  
 Moodle has a feature called books, said books can have many pages. This module combines those pages into one large page for an easier reading experience.
 ![Example of Single Page Books](https://i.imgur.com/NS2jQyU.png "Example of Single Page Books")
-    * Single Page Dictionaries  
+    * **Single Page Dictionaries**  
 Moodle's dictionaries are usually split into multiple pages with just a few items on each page, this automatically loads all items on one page.
-    * Middle-Click Fix  
+    * **Middle-Click Fix**  
 Middle-clicking offsite links sometimes opens another moodle tab with just the offsite link that you have to click again. This adds a flag to automatically redirect you to that page instead of having to click twice.
-    * Popups As Tabs  
+    * **Popups As Tabs**  
 When editing a course, teachers have an option to have links open in tiny popup windows. These little windows are just awful, modern browsers have tabs for a reason, so this module forces these popups to open as normal links.
-    * Prevent Logging Out  
+    * **Prevent Logging Out**  
 Moodle sessions expire when you're idle for too long, which can cause issues if you're taking a test or something that shouldn't be interrupted. This module performs a GET request on the moodle environment's homepage every 10 minutes, thus hopefully preventing logout due to inactivity.
