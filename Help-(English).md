@@ -1,5 +1,4 @@
 * **How do I enable the extension?**  
-Mine enda 
 Navigate to the Moodle environment of your choice and click the ![extension button](https://i.imgur.com/M2wNrlz.png "extension button"). The button in the popup should display the hostname of the site you're on, click it to run the extension on that site. If you're turning it on for the first time, it will require permission to access the site. That's it, you should be done!  
 &nbsp;  
 As a footnote: Give it a couple of seconds before reopening the prompt, it may take a few moments to check the site. If it then says `not moodle`, check to see you're focused on a valid Moodle environment. 
