@@ -30,7 +30,7 @@ Moodle keskkonnas on olemas raamatud. Nende erinevad lehed või peatükid on kõ
 Moodle sõnastikud näitavad ainult mõne tähenduse ühel lehel, kuid on ka võimalik kõiki korraga näha, see moodul automaatselt näitab kõiki ühel lehel.
     * **Keskklõpsu parandus**  
 Keskmise klõpsuga uues vaheles välise lingi avamine alati ei tööta, see tihti teeb lahti teise Moodle vahelehe, kus tuleb teist korda lingile vajutada. Keskklõpsu parandus muudab seda käitumist, nii et ühe keskklõpsuga avaneb väline link uues vaheaknas.
-    * **Hüpikaknad vahelehtedena**  
-When editing a course, teachers have an option to have links open in tiny popup windows. These little windows are just awful, modern browsers have tabs for a reason, so this module forces these popups to open as normal links.
+    * **Hüpikakna Eemaldaja**  
+Kursust koostades on õpetajatel võimalus materjale ja linke avada hüpikaknas. Nendest lugemine ja nende üldine kasutamine on vastik, tänapäevastel brauseritel on vaheaknad palju mugavamad. Seega see moodul sunnib kõik sellised hüpikaknad normaalselt avanema.
     * **Väldi välja logimist**  
-Moodle sessions expire when you're idle for too long, which can cause issues if you're taking a test or something that shouldn't be interrupted. This module performs a GET request on the Moodle environment's homepage every 10 minutes, thus hopefully preventing logout due to inactivity.
+Moodle sessioonid ei ole lõpmatud, kui oled liiga pikalt ühel lehel, siis pead uuesti sisse logima. See moodul küsib iga kümne minuti tagant Moodli keskkonna kodulehte ja seega väldib inaktiivsuse tõttu välja logimist, mis oleks väga ebameeldiv näiteks testi tehes.
