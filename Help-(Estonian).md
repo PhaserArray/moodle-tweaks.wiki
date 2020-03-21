@@ -25,7 +25,7 @@ Moodulid laadivad koos lehega. Pärast nende oleku muutust on vaja värskendada 
 Hetkel on 5 moodulit, kuid [võite siin lingil Inglise keeles rohkem soovitada](https://github.com/PhaserArray/moodle-tweaks/issues). Need moodulid on:  
     * **Ühelehelised Raamatud**  
 Moodle keskkonnas on olemas raamatud. Nende erinevad lehed või peatükid on kõik erinevatel linkidel, see moodul kombineerib need üheks pikaks leheks.
-![Example of Single Page Books](https://i.imgur.com/NS2jQyU.png "Example of Single Page Books")
+![Üheleheliste Raamatute Näide](https://i.imgur.com/8jzLSGL.png "Üheleheliste Raamatute Näide")
     * **Ühelehelised Sõnastikud**  
 Moodle sõnastikud näitavad ainult mõne tähenduse ühel lehel, kuid on ka võimalik kõiki korraga näha, see moodul automaatselt näitab kõiki ühel lehel.
     * **Keskklõpsu parandus**  
