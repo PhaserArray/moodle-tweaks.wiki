@@ -13,13 +13,13 @@ See brauseri laiendus töötab ainult Moodle 3.x saitidel, versiooni otsitakse e
 Nuppudel on kolm võimalikku olekut: sees (sinine), väljas (valge), mitte-vajutatav (hall)
 
 * **Mis on moodulid?**  
-Moodulid on põhimõtteliselt erinevad laienduse funktsioonid. Need on moodulid, kuna need on kõik eraldatud väiksed skriptid.
+Moodulid on põhimõtteliselt erinevad laienduse funktsioonid. Need on moodulid, kuna need on kõik laaditavad eraldatud väiksed skriptid.
 
-* **How do I toggle modules?**  
-You can only toggle individual modules on a site-by-site basis by clicking on their respective buttons in the extension popup menu. The buttons to toggle modules only show up when the extension is running on that particular site, if it's not, they're all off.
+* **Kuidas ma lülitan mooduleid sisse/välja?**  
+Mooduleid lülitatakse sisse iga saidi jaoks eraldi. Nende lülitamiseks peab saidil laiendus jooksma, siis muutuvad nähtavaks selle saidi nupu all ka moodulite nupud. Mooduli sisse või välja lülitamiseks vajuta sellele vastavat nuppu.
 
-* **I toggled a module, but the changes didn't take effect, what gives?**  
-Modules are loaded when a matching page loads, you need to reload the page for the changes to take effect.
+* **Ma muutsin mooduli olekut, miks see kohe saidil ei muutunud?**  
+Moodulid laadivad koos lehega. Pärast nende oleku muutmist on vaja värskendada juba lahti olevad Moodle keskkonna lehed.
 
 * **What does each module do?**  
 There are currently 5 modules, but feel free to suggest more [by opening an issue](https://github.com/PhaserArray/moodle-tweaks/issues). They are:  
