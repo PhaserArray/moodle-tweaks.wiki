@@ -24,10 +24,10 @@ Moodulid laadivad koos lehega. Pärast nende oleku muutust on vaja värskendada 
 * **Mis moodulid on hetkel olemas ja mida need teevad?**  
 Hetkel on 5 moodulit, kuid [võite siin lingil Inglise keeles rohkem soovitada](https://github.com/PhaserArray/moodle-tweaks/issues). Need moodulid on:  
     * **Ühelehelised Raamatud**  
-Moodle has a feature called books, said books can have many pages. This module combines those pages into one large page for an easier reading experience.
+Moodle keskkonnas on olemas raamatud. Nende erinevad lehed või peatükid on kõik erinevatel linkidel, see moodul kombineerib need üheks pikaks leheks.
 ![Example of Single Page Books](https://i.imgur.com/NS2jQyU.png "Example of Single Page Books")
     * **Ühelehelised Sõnastikud**  
-Moodle's dictionaries are usually split into multiple pages with just a few items on each page, this automatically loads all items on one page.
+Moodle sõnastikud näitavad ainult mõne tähenduse ühel lehel, kuid on ka võimalik kõiki korraga näha, see moodul automaatselt näitab kõiki ühel lehel.
     * **Keskklõpsu parandus**  
 Middle-clicking offsite links sometimes opens another Moodle tab with just the offsite link that you have to click again. This adds a flag to automatically redirect you to that page instead of having to click twice.
     * **Hüpikaknad vahelehtedenas**  
