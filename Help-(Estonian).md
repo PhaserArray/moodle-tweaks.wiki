@@ -1,20 +1,19 @@
-* **How do I enable the extension?**  
-Mine enda 
-Navigate to the Moodle environment of your choice and click the ![extension button](https://i.imgur.com/M2wNrlz.png "extension button"). The button in the popup should display the hostname of the site you're on, click it to run the extension on that site. If you're turning it on for the first time, it will require permission to access the site. That's it, you should be done!  
+* **Kuidas lülitan laienduse saidil sisse?**  
+Mine valitud kasutatava Moodle keskkonna saidile ja vajuta laiendus nuppu ![laienduse nupu ikoon](https://i.imgur.com/M2wNrlz.png "laienduse nupu ikoon"). Avanenud aknas peaks olema nupp koos saidi aadressiga, vajuta selle peale sellel saidil laienduse käivitamiseks. Esimest korda saidil joostes küsib laiendus sellele ligipääsuks luba. See ongi kõik, laiendus peaks nüüd antud lehel jooksma.  
 &nbsp;  
-As a footnote: Give it a couple of seconds before reopening the prompt, it may take a few moments to check the site. If it then says `not moodle`, check to see you're focused on a valid Moodle environment. 
+Märkusena: Pärast laienduse sisselülitamist, oota paar sekundit enne laienduse menüü taasavamist. Kui menüü taasavades ütleb nupp `pole moodle`, siis kontrolli, et sa oled Moodle saidil.
 
-* **How do I disable the extension?**  
-If you wish to disable the extension on a specific domain, the process is the same as enabling it: Navigate to the domain, click the extension button and click on the blue button at the top to stop running it.
+* **Kuidas lülitan laienduse saidil välja?**  
+Laienduse antud saidil väljalülitamine on peaaegu sama selle sisselülitamisega: Navigeeri valitud saidile ja vajuta laienduse nuppu, avanud menüüs vajuta kõige ülemist sinist saidi aadressiga nuppu.
 
-* **Does this work with my Moodle environment?**  
-This extension only runs on Moodle 3.x, which is checked by looking for the version string in the first 250 characters of  `/lib/upgrade.txt`.
+* **Kas see laiendus töötab minu Moodle keskkonnaga? Mitmel Moodle saidil saan seda kasutada?**  
+See brauseri laiendus töötab ainult Moodle 3.x saitidel, versiooni otsitakse esimeses 250 tähemärgis lehel `/lib/upgrade.txt`. Laiendus võib joosta rohkem kui ühel Moodle saidil, kuid jäta meelde, sätted salvestatakse igale saidil eraldi.
 
-* **What do the button colors mean?**  
-All buttons have three possible states: on (blue), off (white), unclickable (grey)
+* **Mida tähendavad nupu värvid?**  
+Nuppudel on kolm võimalikku olekut: sees (sinine), väljas (valge), mitte-vajutatav (hall)
 
-* **What are modules?**  
-Modules are essentially different features of the extension. They are called modules, because they are all separate little scripts.
+* **Mis on moodulid?**  
+Moodulid on põhimõtteliselt erinevad laienduse funktsioonid. Need on moodulid, kuna need on kõik eraldatud väiksed skriptid.
 
 * **How do I toggle modules?**  
 You can only toggle individual modules on a site-by-site basis by clicking on their respective buttons in the extension popup menu. The buttons to toggle modules only show up when the extension is running on that particular site, if it's not, they're all off.
