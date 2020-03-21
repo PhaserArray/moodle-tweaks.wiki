@@ -33,4 +33,4 @@ Keskmise klõpsuga uues vaheles välise lingi avamine alati ei tööta, see tiht
     * **Hüpikakna Eemaldaja**  
 Kursust koostades on õpetajatel võimalus materjale ja linke avada hüpikaknas. Nendest lugemine ja nende üldine kasutamine on vastik, tänapäevastel brauseritel on vaheaknad palju mugavamad. Seega see moodul sunnib kõik sellised hüpikaknad normaalselt avanema.
     * **Väldi välja logimist**  
-Moodle sessioonid ei ole lõpmatud, kui oled liiga pikalt ühel lehel, siis pead uuesti sisse logima. See moodul küsib iga kümne minuti tagant Moodli keskkonna kodulehte ja seega väldib inaktiivsuse tõttu välja logimist, mis oleks väga ebameeldiv näiteks testi tehes.
+Moodle sessioonid ei ole lõpmatud, kui oled liiga pikalt ühel lehel, siis pead uuesti sisse logima. See moodul küsib iga kümne minuti tagant Moodle keskkonna kodulehte ja seega väldib inaktiivsuse tõttu välja logimist, mis oleks väga ebameeldiv näiteks testi tehes.
